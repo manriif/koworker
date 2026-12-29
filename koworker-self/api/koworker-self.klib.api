@@ -1,0 +1,16 @@
+// Klib ABI Dump
+// Targets: [js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.manriif.koworker:koworker-self>
+final val koworker.self/workerName // koworker.self/workerName|{}workerName[0]
+    final fun <get-workerName>(): kotlin/String // koworker.self/workerName.<get-workerName>|<get-workerName>(){}[0]
+
+final fun koworker.self/close() // koworker.self/close|close(){}[0]
+final fun koworker.self/onBytes(kotlin/Function1<kotlin/ByteArray, kotlin/Unit>) // koworker.self/onBytes|onBytes(kotlin.Function1<kotlin.ByteArray,kotlin.Unit>){}[0]
+final fun koworker.self/onMessage(kotlin/Function1<kotlin/String, kotlin/Unit>) // koworker.self/onMessage|onMessage(kotlin.Function1<kotlin.String,kotlin.Unit>){}[0]
+final fun koworker.self/postMessage(kotlin/ByteArray) // koworker.self/postMessage|postMessage(kotlin.ByteArray){}[0]
+final fun koworker.self/postMessage(kotlin/String) // koworker.self/postMessage|postMessage(kotlin.String){}[0]

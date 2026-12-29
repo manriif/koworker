@@ -1,0 +1,53 @@
+// Klib ABI Dump
+// Targets: [js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.manriif.koworker:koworker>
+open annotation class koworker/InternalKoworkerApi : kotlin/Annotation { // koworker/InternalKoworkerApi|null[0]
+    constructor <init>() // koworker/InternalKoworkerApi.<init>|<init>(){}[0]
+}
+
+final class koworker/Endpoint { // koworker/Endpoint|null[0]
+    final fun onBytes(kotlin/Function1<kotlin/ByteArray, kotlin/Unit>) // koworker/Endpoint.onBytes|onBytes(kotlin.Function1<kotlin.ByteArray,kotlin.Unit>){}[0]
+    final fun onMessage(kotlin/Function1<kotlin/String, kotlin/Unit>) // koworker/Endpoint.onMessage|onMessage(kotlin.Function1<kotlin.String,kotlin.Unit>){}[0]
+    final fun postMessage(kotlin/ByteArray) // koworker/Endpoint.postMessage|postMessage(kotlin.ByteArray){}[0]
+    final fun postMessage(kotlin/String) // koworker/Endpoint.postMessage|postMessage(kotlin.String){}[0]
+
+    // Targets: [js]
+    constructor <init>(kotlin/Any) // koworker/Endpoint.<init>|<init>(kotlin.Any){}[0]
+
+    // Targets: [wasmJs]
+    constructor <init>(kotlin.js/JsAny) // koworker/Endpoint.<init>|<init>(kotlin.js.JsAny){}[0]
+}
+
+final class koworker/Worker { // koworker/Worker|null[0]
+    constructor <init>(koworker/WorkerScript, kotlin/String = ...) // koworker/Worker.<init>|<init>(koworker.WorkerScript;kotlin.String){}[0]
+
+    final val jsWorker // koworker/Worker.jsWorker|{}jsWorker[0]
+        // Targets: [js]
+        final fun <get-jsWorker>(): kotlin/Any // koworker/Worker.jsWorker.<get-jsWorker>|<get-jsWorker>(){}[0]
+
+        // Targets: [wasmJs]
+        final fun <get-jsWorker>(): kotlin.js/JsAny // koworker/Worker.jsWorker.<get-jsWorker>|<get-jsWorker>(){}[0]
+    final val name // koworker/Worker.name|{}name[0]
+        final fun <get-name>(): kotlin/String // koworker/Worker.name.<get-name>|<get-name>(){}[0]
+
+    final fun onBytes(kotlin/Function1<kotlin/ByteArray, kotlin/Unit>) // koworker/Worker.onBytes|onBytes(kotlin.Function1<kotlin.ByteArray,kotlin.Unit>){}[0]
+    final fun onError(kotlin/Function1<kotlin/String, kotlin/Unit>) // koworker/Worker.onError|onError(kotlin.Function1<kotlin.String,kotlin.Unit>){}[0]
+    final fun onMessage(kotlin/Function1<kotlin/String, kotlin/Unit>) // koworker/Worker.onMessage|onMessage(kotlin.Function1<kotlin.String,kotlin.Unit>){}[0]
+    final fun postMessage(kotlin/ByteArray) // koworker/Worker.postMessage|postMessage(kotlin.ByteArray){}[0]
+    final fun postMessage(kotlin/String) // koworker/Worker.postMessage|postMessage(kotlin.String){}[0]
+    final fun terminate() // koworker/Worker.terminate|terminate(){}[0]
+}
+
+final class koworker/WorkerScript { // koworker/WorkerScript|null[0]
+    constructor <init>(kotlin/String, kotlin/String) // koworker/WorkerScript.<init>|<init>(kotlin.String;kotlin.String){}[0]
+
+    final val address // koworker/WorkerScript.address|{}address[0]
+        final fun <get-address>(): kotlin/String // koworker/WorkerScript.address.<get-address>|<get-address>(){}[0]
+    final val name // koworker/WorkerScript.name|{}name[0]
+        final fun <get-name>(): kotlin/String // koworker/WorkerScript.name.<get-name>|<get-name>(){}[0]
+}

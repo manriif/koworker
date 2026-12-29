@@ -1,0 +1,23 @@
+public abstract class koworker/gradle/KoworkerExtension {
+	public abstract fun getDirectory ()Lorg/gradle/api/provider/Property;
+	public abstract fun getPackageName ()Lorg/gradle/api/provider/Property;
+	public final fun getTestWorkers ()Lorg/gradle/api/NamedDomainObjectContainer;
+	public final fun getWorkers ()Lorg/gradle/api/NamedDomainObjectContainer;
+}
+
+public final class koworker/gradle/KoworkerPlugin : org/gradle/api/Plugin {
+	public fun <init> ()V
+	public synthetic fun apply (Ljava/lang/Object;)V
+	public fun apply (Lorg/gradle/api/Project;)V
+}
+
+public abstract class koworker/gradle/WebWorker : org/gradle/api/Named {
+	public final fun associateWithMain ()V
+	public final fun compilerOptions (Lorg/gradle/api/Action;)V
+	public final fun dependencies (Lorg/gradle/api/Action;)V
+	public fun getName ()Ljava/lang/String;
+	public final fun getSourceSet ()Lorg/jetbrains/kotlin/gradle/plugin/KotlinSourceSet;
+	public final fun jsCompilerOptions (Lorg/gradle/api/Action;)V
+	public final fun wasmJsCompilerOptions (Lorg/gradle/api/Action;)V
+}
+

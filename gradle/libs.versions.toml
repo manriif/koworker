@@ -1,0 +1,31 @@
+[versions]
+
+# Project version
+koworker = "0.0.1"
+
+# JVM
+jvm-toolchain-default = "17"
+
+# Libs
+gmazzo-buildConfig = "6.1.2"
+gradle-pluginPublish = "2.2.1"
+kotlin = "2.5.0"
+kotlinx-coroutines = "1.11.0"
+
+[plugins]
+
+koworker = { id = "io.github.manriif.koworker", version.ref = "koworker" }
+
+gmazzo-buildConfig = { id = "com.github.gmazzo.buildconfig", version.ref = "gmazzo-buildConfig" }
+gradle-pluginPublish = { id = "com.gradle.plugin-publish", version.ref = "gradle-pluginPublish" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+
+[libraries]
+
+koworker-gradlePlugin = { module = "io.github.manriif.koworker:koworker-gradle-plugin", version.ref = "koworker" }
+koworker-runtime = { module = "io.github.manriif.koworker:koworker", version.ref = "koworker" }
+koworker-self = { module = "io.github.manriif.koworker:koworker-self", version.ref = "koworker" }
+
+kotlin-gradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+kotlinx-coroutinesCore = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
